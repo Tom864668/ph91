@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>PH 19 - Deposit</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="box">
+
+<h1>PH 19</h1>
+<h2>Deposit Funds</h2>
+
+<h3>MTN Mobile Money</h3>
+
+<p>Number:</p>
+<h2 style="color:gold;">0768786458</h2>
+
+<p>Name:</p>
+<h3>ISMA SEMAKULA</h3>
+
+
+<input id="amount" type="number" placeholder="Amount (UGX)">
+
+<input id="transaction" type="text" placeholder="Transaction ID">
+
+
+<button onclick="submitDeposit()">
+Submit Deposit
+</button>
+
+
+<a href="dashboard.html">
+<button>Dashboard</button>
+</a>
+
+
+</div>
+
+
+<script>
+
+function submitDeposit(){
+
+let amount = document.getElementById("amount").value;
+let transaction = document.getElementById("transaction").value;
+
+
+if(amount=="" || transaction==""){
+alert("Fill all details");
+return;
+}
+
+
+// Save deposit
+localStorage.setItem("depositAmount", amount);
+localStorage.setItem("transactionID", transaction);
+
+
+alert("Deposit submitted successfully");
+
+window.location.href="dashboard.html";
+
+}
+
+</script>
+
+
+</body>
+</html>

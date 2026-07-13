@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PH 19</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+    background:#000;
+    color:#fff;
+    overflow:hidden;
+}
+
+/* Animated background */
+.bg{
+    position:fixed;
+    inset:0;
+    background:
+    radial-gradient(circle at 20% 20%, rgba(255,255,255,.08), transparent 35%),
+    radial-gradient(circle at 80% 30%, rgba(255,255,255,.06), transparent 30%),
+    radial-gradient(circle at 50% 80%, rgba(255,255,255,.05), transparent 35%);
+    animation:move 12s ease-in-out infinite alternate;
+}
+
+@keyframes move{
+    from{transform:scale(1) translateY(0);}
+    to{transform:scale(1.15) translateY(-30px);}
+}
+
+.container{
+    position:relative;
+    z-index:1;
+    max-width:900px;
+    margin:70px auto;
+    padding:20px;
+}
+
+.card{
+    background:rgba(255,255,255,.08);
+    backdrop-filter:blur(15px);
+    border:1px solid rgba(255,255,255,.15);
+    border-radius:20px;
+    padding:35px;
+    text-align:center;
+}
+
+.logo{
+    font-size:48px;
+    font-weight:bold;
+    letter-spacing:3px;
+}
+
+.tagline{
+    color:#ccc;
+    margin:15px 0 30px;
+    font-size:18px;
+}
+
+button{
+    background:#fff;
+    color:#000;
+    border:none;
+    padding:15px 35px;
+    border-radius:10px;
+    font-weight:bold;
+    cursor:pointer;
+    margin:10px;
+}
+
+table{
+    width:100%;
+    margin-top:30px;
+    border-collapse:collapse;
+}
+
+th,td{
+    padding:15px;
+    border-bottom:1px solid rgba(255,255,255,.15);
+}
+
+th{
+    color:#ddd;
+}
+
+.footer{
+    text-align:center;
+    color:#888;
+    margin-top:30px;
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="bg"></div>
+
+<div class="container">
+
+<div class="card">
+
+<div class="logo">PH 19</div>
+
+<p class="tagline">
+Modern Investment Platform
+</p>
+
+<h2>Start from UGX 30,000</h2>
+
+<br>
+
+<button>Register</button>
+<button>Login</button>
+
+<table>
+
+<tr>
+<th>Plan</th>
+<th>Minimum</th>
+<th>Duration</th>
+</tr>
+
+<tr>
+<td>Starter</td>
+<td>UGX 30,000</td>
+<td>15 Days</td>
+</tr>
+
+<tr>
+<td>Basic</td>
+<td>UGX 70,000</td>
+<td>15 Days</td>
+</tr>
+
+<tr>
+<td>Bronze</td>
+<td>UGX 100,000</td>
+<td>15 Days</td>
+</tr>
+
+<tr>
+<td>Silver</td>
+<td>UGX 500,000</td>
+<td>15 Days</td>
+</tr>
+
+<tr>
+<td>Gold</td>
+<td>UGX 1,000,000</td>
+<td>15 Days</td>
+</tr>
+
+<tr>
+<td>Diamond</td>
+<td>UGX 5,000,000</td>
+<td>15 Days</td>
+</tr>
+
+</table>
+
+</div>
+
+<div class="footer">
+© 2026 PH 19
+</div>
+
+</div>
+
+</<section class="plans">
+
+<h2>Investment Plans</h2>
+
+<table class="plan-table">
+
+<thead>
+<tr>
+<th>Plan</th>
+<th>Investment</th>
+<th>Daily Income</th>
+<th>Duration</th>
+<th>Total Income</th>
+<th>Total Value</th>
+</tr>
+</thead>
+
+<tbody>
+
+<tr>
+<td>Starter</td>
+<td>UGX 30,000</td>
+<td>UGX 1,666.67</td>
+<td>15 Days</td>
+<td>UGX 25,000</td>
+<td>UGX 55,000</td>
+</tr>
+
+<tr>
+<td>Basic</td>
+<td>UGX 70,000</td>
+<td>UGX 14,000</td>
+<td>15 Days</td>
+<td>UGX 210,000</td>
+<td>UGX 280,000</td>
+</tr>
+
+<tr>
+<td>Bronze</td>
+<td>UGX 100,000</td>
+<td>UGX 20,000</td>
+<td>15 Days</td>
+<td>UGX 300,000</td>
+<td>UGX 400,000</td>
+</tr>
+
+<tr>
+<td>Premium</td>
+<td>UGX 200,000</td>
+<td>UGX 40,000</td>
+<td>15 Days</td>
+<td>UGX 600,000</td>
+<td>UGX 800,000</td>
+</tr>
+
+<tr>
+<td>Silver</td>
+<td>UGX 500,000</td>
+<td>UGX 100,000</td>
+<td>15 Days</td>
+<td>UGX 1,500,000</td>
+<td>UGX 2,000,000</td>
+</tr>
+
+<tr>
+<td>Gold</td>
+<td>UGX 1,000,000</td>
+<td>UGX 200,000</td>
+<td>15 Days</td>
+<td>UGX 3,000,000</td>
+<td>UGX 4,000,000</td>
+</tr>
+
+<tr>
+<td>Diamond</td>
+<td>UGX 5,000,000</td>
+<td>UGX 1,000,000</td>
+<td>15 Days</td>
+<td>UGX 15,000,000</td>
+<td>UGX 20,000,000</td>
+</tr>
+
+</tbody>
+
+</table>
+
+<p class="notice">
+Demo Notice: The figures in this table are sample values for demonstration purposes only.
+</p>
+
+</section>
+
+<style>
+
+.plans{
+max-width:1100px;
+margin:50px auto;
+padding:20px;
+}
+
+.plans h2{
+text-align:center;
+margin-bottom:20px;
+color:#fff;
+}
+
+.plan-table{
+width:100%;
+border-collapse:collapse;
+background:#111;
+color:#fff;
+border-radius:12px;
+overflow:hidden;
+}
+
+.plan-table th{
+background:#fff;
+color:#000;
+padding:15px;
+}
+
+.plan-table td{
+padding:15px;
+text-align:center;
+border-bottom:1px solid #333;
+}
+
+.plan-table tr:hover{
+background:#1c1c1c;
+transition:.3s;
+}
+
+.notice{
+margin-top:15px;
+text-align:center;
+font-size:14px;
+color:#bbb;
+}
+
+</style>> 
+</html>

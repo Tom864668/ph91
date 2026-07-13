@@ -1,0 +1,12 @@
+<script>
+
+let deposit = localStorage.getItem("depositAmount");
+
+if(deposit){
+
+document.getElementById("balance").innerHTML =
+"UGX " + Number(deposit).toLocaleString();
+
+}
+
+</script>
